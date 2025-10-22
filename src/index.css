@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-primary: #E9DDCF;
+  --color-secondary-text: #000;
+  --color-button: #fefe;
+}
+
+.clip-slant {
+  clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+}
