@@ -1,6 +1,6 @@
 import React from 'react'
 import Logo from "../../assets/Jaegwad/Logo bg.png"
-import { Button } from '../libs/Button'
+import { Button } from '../libs/Buttons'
 
 export const Nav = () => {
   return (

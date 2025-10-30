@@ -1,4 +1,4 @@
-import { Button } from "./components/libs/Button";
+import { Button } from "./components/libs/Buttons";
 
 export default function Craftsmanship() {
   return (

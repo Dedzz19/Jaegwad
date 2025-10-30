@@ -1,6 +1,5 @@
+import { Button } from "./components/ui/Button";
 import HeroImg from "../src/assets/Jaegwad/Flyer.jpg"
-import { Button } from "./components/libs/Button";
-
 
 export default function Hero() {
   return (
