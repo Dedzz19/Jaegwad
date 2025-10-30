@@ -16,7 +16,7 @@ export function CallToAction() {
               Shop Collection
               <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
             </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+            <Button size="lg" variant="outline" className="border-white  hover:bg-white/10 bg-transparent">
               Schedule Consultation
             </Button>
           </div>
